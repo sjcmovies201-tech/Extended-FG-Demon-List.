@@ -47,6 +47,7 @@ const DEMO_LEVELS = [
   { name: "Windy Landscape",  creator: "Woogi411", verifier: "StartingXY", video: "https://www.youtube.com/watch?v=dKY5rKxTK0s", gameId: "4957691", requirement: 100 },
   { name: "Future Funk",  creator: "JonathanGD", verifier: "Particlez", video: "https://youtu.be/e7lbUH2bgnY?si=mc7KGh7LZzGjw1-H", gameId: "44062068", requirement: 100 },
   { name: "Thermodynamix",  creator: "Flash", verifier: "StartingXY", video: "https://www.youtube.com/watch?v=31RfJQ822Ug", gameId: "38445559", requirement: 100 },
+  { name: "Jawbreaker",  creator: "ZenthicAlpha", verifier: "ObbyFraud", video: "https://www.youtube.com/watch?v=zpY9aYOPD0Q", gameId: "6939821", requirement: 100 },
   { name: "Nine Circles",  creator: "Zobros", verifier: "StartingXY", video: "https://www.youtube.com/watch?v=jbWbADw4nIA", gameId: "38445559", requirement: 100 },
   { name: "Temple Of Time",  creator: "DavJT", verifier: "Driftaway", video: "https://youtu.be/DZEFTNVbcLw?is=WucKWZxsM0BCqWoj", gameId: "68408784", requirement: 100 },
   { name: "Megalovania",  creator: "EternaswipVMAX", verifier: "StartingXY", video: "https://www.youtube.com/watch?v=ZCB_gYNOhSk", gameId: "15427055", requirement: 100 },
@@ -81,4 +82,5 @@ const DEMO_RECORDS = [
   { player: "Driftaway", level: "Future Funk", progress: 100, video: "https://youtu.be/3Lu0LKVeXmQ?is=GECuAi2peYJJDdGH" },
   { player: "Driftaway", level: "Megalovania", progress: 100, video: "https://youtu.be/PADNAfafecQ?is=A0JL10oQnIwK1JVY" },
   { player: "Particlez", level: "Supersonic", progress: 100, video: "https://youtu.be/kjbIejNmCyA?si=4eXw0dpz3vwnj_w3" },
+  { player: "ObbyFraud", level: "Jawbreaker", progress: 100, video: "https://www.youtube.com/watch?v=zpY9aYOPD0Q" },
 ];
