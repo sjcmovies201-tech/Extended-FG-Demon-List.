@@ -10,8 +10,8 @@
 const SITE = {
   name: "The UFGIG Demonlist",                       // big title at the top
   tagline: "The hardest levels, beaten from our group!",     // small text under the title
-  mainListSize: 25,       // levels #1 to #75 are the "Main List"
-  extendedListSize: 25,  // levels #76 to #150 are the "Extended List"
+  mainListSize: 40,       // levels #1 to #75 are the "Main List"
+  extendedListSize: 35,  // levels #76 to #150 are the "Extended List"
                           // anything after that is the "Legacy List" (0 points)
   top1Points: 350         // how many points the   #1 level is worth
 };
