@@ -1,0 +1,37 @@
+/* =====================================================================
+   CHALLENGE LIST. Edited exactly like the normal list in config.js.
+   Open it from the three-line menu at the top left of the site.
+   Points players earn here are ADDED to their normal points.
+
+   GOLDEN RULES: keep the "quotes", keep the commas, don't delete brackets.
+   ===================================================================== */
+
+/* ---------- 1) CHALLENGE LIST SETTINGS ---------- */
+const CHALLENGE_SETTINGS = {
+  title: "Challenge List",                           // big title on the page
+  tagline: "Short, hard challenges beaten from our group!", // small text under it
+  listSize: 25,       // challenges #1 to #25 give points. After that = "legacy" (0 points)
+  top1Points: 100     // how many points the #1 challenge is worth
+};
+
+/* ---------- 2) THE CHALLENGES ----------
+   The FIRST one is #1, the second is #2, and so on.
+   To move one, cut and paste its line. To add one, copy a whole line.
+   To remove one, delete its line. Keep the comma at the end.
+   requirement = the % a player needs for it to count (usually 100)
+*/
+const CHALLENGE_LEVELS = [
+  { name: "Example Challenge One",   creator: "Builder A", verifier: "Player A", video: "", gameId: "", requirement: 100 },
+  { name: "Example Challenge Two",   creator: "Builder B", verifier: "Player B", video: "", gameId: "", requirement: 100 },
+  { name: "Example Challenge Three", creator: "Builder C", verifier: "Player A", video: "", gameId: "", requirement: 100 },
+];
+
+/* ---------- 3) THE CHALLENGE RECORDS ----------
+   Copy a line to add a record. "level" must match a challenge name above.
+   progress = the percent they got (100 = beat it).
+*/
+const CHALLENGE_RECORDS = [
+  { player: "Player A", level: "Example Challenge One", progress: 100, video: "" },
+  { player: "Player B", level: "Example Challenge Two", progress: 100, video: "" },
+  { player: "Player A", level: "Example Challenge Three", progress: 100, video: "" },
+];
