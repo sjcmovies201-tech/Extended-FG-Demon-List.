@@ -21,7 +21,7 @@ const CHALLENGE_SETTINGS = {
    requirement = the % a player needs for it to count (usually 100)
 */
 const CHALLENGE_LEVELS = [
-  { name: "Example Challenge One",   creator: "Builder A", verifier: "Player A", video: "", gameId: "", requirement: 100 },
+  { name: "Hopeless Hell",   creator: "StartingXY", verifier: "StartingXY", video: "https://www.youtube.com/watch?v=eE6EGXNhwRQ", gameId: "", requirement: 100 },
   { name: "Example Challenge Two",   creator: "Builder B", verifier: "Player B", video: "", gameId: "", requirement: 100 },
   { name: "Example Challenge Three", creator: "Builder C", verifier: "Player A", video: "", gameId: "", requirement: 100 },
 ];
@@ -31,7 +31,7 @@ const CHALLENGE_LEVELS = [
    progress = the percent they got (100 = beat it).
 */
 const CHALLENGE_RECORDS = [
-  { player: "Player A", level: "Example Challenge One", progress: 100, video: "" },
+  { player: "StartingXY", level: "Hopeless Hell", progress: 100, video: "https://www.youtube.com/watch?v=eE6EGXNhwRQ" },
   { player: "Player B", level: "Example Challenge Two", progress: 100, video: "" },
   { player: "Player A", level: "Example Challenge Three", progress: 100, video: "" },
 ];
