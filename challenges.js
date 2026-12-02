@@ -22,7 +22,7 @@ const CHALLENGE_SETTINGS = {
 */
 const CHALLENGE_LEVELS = [
   { name: "Hopeless Hell",   creator: "StartingXY", verifier: "StartingXY", video: "https://www.youtube.com/watch?v=eE6EGXNhwRQ", gameId: "", requirement: 100 },
-  { name: "Example Challenge Two",   creator: "Builder B", verifier: "Player B", video: "", gameId: "", requirement: 100 },
+  { name: "Tung Tung Falltrap",   creator: "Particlez", verifier: "Particlez", video: "https://www.youtube.com/watch?v=o5AcUAb7MiI&t=39s", gameId: "153132983", requirement: 100 },
   { name: "Example Challenge Three", creator: "Builder C", verifier: "Player A", video: "", gameId: "", requirement: 100 },
 ];
 
@@ -32,6 +32,6 @@ const CHALLENGE_LEVELS = [
 */
 const CHALLENGE_RECORDS = [
   { player: "StartingXY", level: "Hopeless Hell", progress: 100, video: "https://www.youtube.com/watch?v=eE6EGXNhwRQ" },
-  { player: "Player B", level: "Example Challenge Two", progress: 100, video: "" },
+  { player: "Particlez", level: "Tung Tung Falltrap", progress: 100, video: "https://www.youtube.com/watch?v=o5AcUAb7MiI&t=39s" },
   { player: "Player A", level: "Example Challenge Three", progress: 100, video: "" },
 ];
