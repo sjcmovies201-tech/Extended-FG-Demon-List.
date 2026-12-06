@@ -103,3 +103,13 @@ nav a.navlink:hover { border-color: var(--accent); }
 .pstats div { flex: 1; min-width: 90px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; text-align: center; }
 .pstats b { display: block; font-size: 1.1rem; color: var(--accent); }
 .pstats span { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; }
+
+/* ---------- levels page ---------- */
+.row.lvl .row-head { gap: 14px; }
+.row.lvl:hover { border-color: var(--accent); }
+.row.lvl .rank { font-size: 1.5rem; min-width: 56px; }
+.row.lvl .thumb { width: 140px; height: 79px; }
+.lvmeta { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap; }
+.chip { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 2px 9px; border-radius: 999px; color: #fff; }
+.chip.main { background: #1f7a3a; } .chip.ext { background: #b8860b; } .chip.leg { background: #6b6b75; }
+@media (max-width: 560px) { .row.lvl .thumb { width: 84px; height: 48px; } .row.lvl .rank { min-width: 40px; font-size: 1.2rem; } }
